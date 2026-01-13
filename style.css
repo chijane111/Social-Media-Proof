@@ -1,0 +1,382 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+  font-family: "Outfit", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  background-color: #f4f4f4;
+  color: #333;
+}
+    
+section{
+    max-width: 1000px;
+    margin: auto;
+    background: #fff;
+    padding: 20px;
+    margin-top: 30px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+#word-container{
+    display: flex;
+    justify-content: space-between;
+    align-content: center;
+    display: flex;
+   justify-content: space-between;
+  align-items: center;
+  padding: 40px 60px;
+  gap: 60px; 
+  position: relative;
+}
+
+#main-container {
+  flex: 1; 
+}
+#main-container h1 {
+  color:#5c146b;
+}
+#main-container p {
+  font-size: 12px;
+  margin-bottom: 15px;
+  color:#5c146b;
+}
+
+
+
+/* Container for reviews */
+#reviews-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+   /* Important: add space for the staircase shift */
+  position: relative;
+}
+
+/* Individual review styling */
+#reviews {
+  background-color: #f4eaf4; 
+  border: #fefcfe 1px solid;
+  padding: 10px 10px 10px 7px; 
+  border-radius: 6px;
+  font-size: 10px; 
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: bold;
+  width: 80%; 
+  
+}
+
+
+
+
+#reviews i {
+  color: #efb403; 
+  
+  
+}
+
+/* Staircase effect */
+#reviews-container #reviews:nth-child(1) {
+  margin-left: 0px;
+  margin-top: 0px;
+}
+
+#reviews-container #reviews:nth-child(2) {
+  margin-left: 40px;
+  margin-top: -10px; /* Changed from -20px for better spacing */
+}
+
+#reviews-container #reviews:nth-child(3) {
+  margin-left: 80px;
+  margin-top: -10px;
+}
+#testimoines-Containers{
+  margin-top: 30px;
+  display:flex;
+  padding-left:  50px;
+  padding-right: 50px;
+}
+#name{
+    font-size: 12px;
+    font-weight: bold;
+}
+.verified{
+    color:#c30d22;
+    font-size: 12px;
+}
+
+#testimoines-Containers #first-testimony, #second-testimony, #third-testimony {
+  background-color: #5c146b;
+  color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  position: relative;
+  height:100%;
+
+}
+#image-container img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+#image-text{
+    font-size: 10px;
+}
+#text-container p {
+  font-size: 14px;
+  margin-top: 10px;
+}
+#second-testimony {
+  margin-left: 20px;
+  margin-top: 10px;
+}
+
+#third-testimony {
+    margin-left: 20px;
+    margin-top: 20px;
+}
+
+/* RESPONSIVE STYLES */
+@media (max-width: 768px) {
+  
+  /* Word container - stack vertically */
+  #word-container {
+    flex-direction: column;
+    padding: 20px;
+    gap: 30px;
+    width: 100%;
+  }
+  
+  #main-container {
+    width: 100%;
+    text-align:center;
+   
+;
+  }
+  
+  #main-container h1 {
+    font-size: 44px;
+  }
+  
+  #main-container p {
+    font-size: 40px;
+    text-align: left;
+  }
+  
+  /* Reviews container - stack vertically, remove staircase */
+  #reviews-container {
+    width: 100%;
+    padding: 20px 0;
+    gap: 15px;
+  }
+  
+  #reviews {
+    width: 100%;
+    margin-left: 0 !important;
+    margin-top: 0 !important;
+    padding: 15px;
+    font-size: 14px;
+    text-align: center;
+    justify-content: center;
+  }
+  @media (max-width: 768px) {
+  
+  /* ... your existing mobile styles ... */
+  
+  /* Reviews - stack stars above text */
+ @media (max-width: 768px) {
+  
+  #reviews {
+    width: 100%;
+    margin-left: 0 !important;
+    margin-top: 0 !important;
+    padding: 15px;
+    font-size: 14px;
+    display: block; /* Change from flex to block */
+    text-align: center;
+  }
+  
+  #reviews i {
+    font-size: 16px;
+    display: inline; /* Keep stars inline */
+    margin-right: 5px;
+  }
+  
+  #reviews p {
+    margin: 8px 0 0 0;
+    font-size: 14px;
+    display: block; /* Text on new line */
+  } 
+  
+  /* Testimonials - stack vertically */
+  #testimoines-Containers {
+    flex-direction: column;
+    padding: 20px;
+    gap: 15px;
+    width: 100%;
+  }
+  
+  #first-testimony,
+  #second-testimony,
+  #third-testimony {
+    width: 100%;
+    margin-left: 0 !important;
+    margin-top: 0 !important;
+    padding: 20px;
+  }
+  
+  #image-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 8px;
+  }
+  
+  #image-container img {
+    width: 50px;
+    height: 50px;
+  }
+  
+  #image-container p {
+    margin: 0;
+    font-size: 14px;
+  }
+  
+  #name {
+    font-weight: bold;
+  }
+  
+  #text-container {
+    margin-top: 15px;
+  }
+  
+  #text-container p {
+    font-size: 14px;
+    line-height: 1.6;
+    text-align: center;
+    margin: 0;
+  }
+}
+
+/* For very small phones */
+@media (max-width: 480px) {
+  
+  #word-container {
+    padding: 15px;
+    gap: 20px;
+  }
+  
+  #main-container h1 {
+    font-size: 20px;
+  }
+  
+  #main-container p {
+    font-size: 13px;
+  }
+  
+  #reviews-container {
+    padding: 15px 0;
+    gap: 10px;
+  }
+  
+
+  
+  #testimoines-Containers {
+    padding: 15px;
+    gap: 10px;
+  }
+  
+  #first-testimony,
+  #second-testimony,
+  #third-testimony {
+    padding: 15px;
+  }
+}
+
+
+
+
+
+    
+@media (max-width: 768px) {
+
+    
+  #testimoines-Containers {
+    flex-direction: column; /* Stack vertically */
+    padding: 20px; /* Less padding on mobile */
+    gap: 15px; /* Little space between divs */
+    width: 100%;
+  }
+  
+  #first-testimony,
+  #second-testimony,
+  #third-testimony {
+    width: 100%; /* Full width */
+    transform: none !important; /* Remove staircase effect */
+    margin-left: 0 !important;
+    margin-top: 0 !important;
+    padding: 20px; /* Less padding on mobile */
+    box-sizing: border-box;
+  }
+  
+  #image-container {
+    display: flex;
+    flex-direction: column; /* Stack image and text vertically */
+    align-items: center; /* Center everything */
+    text-align: center;
+    gap: 8px;
+  }
+  
+  #image-container img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+  
+  #image-container p {
+    margin: 0;
+    font-size: 14px;
+  }
+  
+  #name {
+    font-weight: bold;
+  }
+  
+  #text-container {
+    margin-top: 15px;
+  }
+  
+  #text-container p {
+    font-size: 14px;
+    line-height: 1.6;
+    text-align: center;
+    margin: 0;
+  }
+}
+
+/* For very small phones */
+@media (max-width: 480px) {
+  #testimoines-Containers {
+    padding: 15px;
+    gap: 10px; 
+  }
+  
+  #first-testimony,
+  #second-testimony,
+  #third-testimony {
+    padding: 15px;
+  }
+}
+        
+   
+
+
+   
+}
